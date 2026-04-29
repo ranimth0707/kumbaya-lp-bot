@@ -172,14 +172,3 @@ tail -f ~/kumbaya-lp-bot/kumbaya_bot.log
 4. Kalau pakai VPS, jangan kasih akses root ke orang lain
 
 ---
-
-## Struktur file
-
-```
-kumbaya-lp-bot/
-├── bot.py              ← script utama
-├── config.py           ← config kamu (JANGAN di-push, sudah di .gitignore)
-├── config.example.py   ← template config
-├── .gitignore
-└── README.md
-```
